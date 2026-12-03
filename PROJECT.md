@@ -287,9 +287,10 @@ now supplies bounded partial checkpoints and predicate-specific stages without c
 The separately approved [witness observation](docs/spikes/candidate-npm-witness-observation-result.md)
 now identifies `ci-keys` / `unexpected-keys` while preserving the full INDETERMINATE gate.
 The separately approved [prospective v2 amendment](docs/spikes/candidate-npm-empty-remove-v2-implementation.md)
-now admits only optional empty `remove`, following the read-only producer comparison. Next,
-prepare a separately reviewed finite v2 observation contract for an owner execution decision,
-with exact source/event/resource admission; no live grant is supplied by the offline amendment.
+admits only optional empty `remove`, following the read-only producer comparison. The
+[finite v2 observation protocol](docs/spikes/candidate-npm-empty-remove-v2-observation-contract.md)
+is preparatory only; source/event/resource admission and a separate explicit owner execution
+decision remain unset. It grants no live action.
 Do not infer the old unretained key names or reclassify historical observations. Any later archive
 acquisition or actual target execution needs separate finite authority and fresh admission. No actual runtime hook or
 automatic retry is selected. Actual tar modes and native start stderr were not retained
