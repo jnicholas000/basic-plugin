@@ -72,9 +72,117 @@ If a clone check later proves generally useful beyond this repository, promote t
 
 # Roadmap
 
+The stable mission IDs below retain the numbered missions and their original outcome,
+scope and priority. The bounded Mission 1 register is reconciled against repository
+main `2fe9ab9f2a9ecad7619d3fe1dfd76fc58fb17737` (PR #34). Checked Tasks mean only
+the stated, evidenced scope is complete; they do not imply Mission acceptance,
+live runtime qualification or permission to execute. Missions 2–9 retain their
+existing outcome/planning bullets pending source-evidence Task decomposition;
+no overall completion fraction is inferred.
+
+[PROJECT.md](PROJECT.md#one-next-action) owns the operative One Next Action.
+This register does not select a new live action, change approval gates or
+supersede that pointer.
+
 ## Mission 1: Adaptive Awesome Copilot Site Clone
 
+**Mission ID:** `BP-M1`
+
 **Outcome:** Basic Plugin hosts a recognizable local marketplace experience from a reproducible vendored Awesome Copilot website while absorbing safe upstream changes with minimal maintenance.
+
+### Evidence-backed Task register (BP-M1)
+
+The historical foundation, baseline, in-progress, next and acceptance sections
+below are retained as design and delivery history. The Task register records the
+current bounded checkpoints without changing that acceptance boundary.
+
+#### Phase BP-M1-P1: Structural baseline and guardrails
+
+- [x] {#BP-M1-P1-T1} **Record the original tiered sync guardrail.**
+  [PR #7](https://github.com/jnicholas000/basic-plugin/pull/7)
+  implemented routine/review/architecture classification and the regression
+  suite. The original automated routine path is historical; current automatic
+  advancement remains stopped. This is not proof of today's live sync.
+- [x] {#BP-M1-P1-T2} **Establish the local structural adapter.**
+  [PR #10](https://github.com/jnicholas000/basic-plugin/pull/10) completed the
+  bounded migration from the prior Holo prototype to the current upstream page
+  structure. The local catalog remains the resource source; reviewed architecture
+  identity and mapping are retained in [website/UPSTREAM.md](website/UPSTREAM.md)
+  and [website/upstream-baseline.json](website/upstream-baseline.json).
+  This remains the production structural baseline, not vendored-site parity.
+
+#### Phase BP-M1-P2: Inert candidate preparation
+
+- [x] {#BP-M1-P2-T1} **Establish the first bounded vendoring foundation.**
+  [PR #12](https://github.com/jnicholas000/basic-plugin/pull/12) and
+  [the bounded slice](docs/vendor-slice.md) implement neutral copy/prune/keep
+  configuration, a three-file exact-SHA seed with deterministic provenance,
+  required local catalog overlay and read-only four-state static preflight.
+  Secret-free generation, trusted data-only AQC validation and artifact-promotion
+  separation are implemented; the seed is not a candidate build or parity result.
+- [x] {#BP-M1-P2-T2} **Materialize the reviewed candidate source as inert data.**
+  [PR #18](https://github.com/jnicholas000/basic-plugin/pull/18) and
+  [candidate materialization](docs/candidate-materialization-plan.md) record
+  121 inventoried files, all twelve required inputs and 11/11 focused vendor
+  tests. Result: `MATERIALIZED_UNVALIDATED_SITE`. The throwing catalog guard,
+  accepted inputs/outputs and production structural adapter remain unchanged.
+- [x] {#BP-M1-P2-T3} **Project the local catalog from committed HEAD as data.**
+  [The implemented projection](docs/candidate-catalog-projection-implementation.md)
+  and [consumed-field contract](docs/candidate-catalog-field-contract.md) derive
+  plugin, agent, skill and search payloads from the same local Git inventory,
+  requiring complete local history and no implicit object fetch. Result:
+  `LOCAL_CATALOG_PROJECTED_UNVALIDATED_SITE`. No website activation, install
+  action or site parity has been established.
+
+#### Phase BP-M1-P3: Prospective owned npm v2 observation boundary
+
+- [x] {#BP-M1-P3-T1} **Implement the prospective empty-remove npm contract v2.**
+  [PR #33](https://github.com/jnicholas000/basic-plugin/pull/33) and
+  [the offline amendment](docs/spikes/candidate-npm-empty-remove-v2-implementation.md)
+  permit optional `remove` only as an empty array; ten synthetic groups verify
+  the bounded amendment. V1 and all six historical receipts remain unchanged;
+  prior INDETERMINATE outcomes are not reclassified. No actual npm/runtime qualification
+  or retry is established.
+- [x] {#BP-M1-P3-T2} **Document and review the finite v2 observation protocol.**
+  [PR #34](https://github.com/jnicholas000/basic-plugin/pull/34) and
+  [the protocol](docs/spikes/candidate-npm-empty-remove-v2-observation-contract.md)
+  preserve the exact source pins, fresh admission conditions, independent
+  review, one-observation limit, cleanup and outcome rubric. Preparatory only:
+  no execution grant, active hook or result.
+- [ ] {#BP-M1-P3-T3} **Bind fresh source, event, resource and owner decision.**
+  **Blocked / unset.** Before any separately selected observation, establish
+  the exact future source and native test-merge/event/attempt identities,
+  current runner and tool/runtime evidence, CI/time budget and both independently
+  checked capacity anchors, clean inputs, reviewed one-use guard and retention/
+  retirement plan. Require a new explicit finite owner decision; a prior
+  approval, successful control, document or elapsed time is not that decision.
+  Follow the exact [protocol prerequisites](docs/spikes/candidate-npm-empty-remove-v2-observation-contract.md#prerequisites-known-and-unset).
+- [ ] {#BP-M1-P3-T4} **If separately authorized, observe the one exact owned v2
+  empty graph and retain its literal outcome.** **Blocked by BP-M1-P3-T3;
+  not executed.** Preserve the bounded admission checks, no retry/fallback,
+  first failure witness, post-input preservation, both cleanups and hook
+  retirement. A PASS applies only to this observation, not a dependency or
+  upstream build. A FAIL or INCONCLUSIVE remains nonqualifying; do not
+  reclassify historical INDETERMINATE results. See the
+  [protocol outcome rubric](docs/spikes/candidate-npm-empty-remove-v2-observation-contract.md#outcome-rubric-under-unchanged-v2).
+
+#### Phase BP-M1-P4: Candidate integration and parity
+
+- [ ] {#BP-M1-P4-T1} **Prepare candidate-only asserted local source/install/nav
+  overlays against the inert projection.** **Gated / not selected.** Preserve
+  overlay/source identity and the throwing guard until the separate execution
+  boundary is supported; the raw projection does not activate a website.
+  See [catalog-parity plan](docs/candidate-catalog-parity-plan.md).
+- [ ] {#BP-M1-P4-T2} **Prove credential-free candidate dependency/build and
+  browser/site parity.** **Gated / not selected.** Require the separate reviewed
+  npm and upstream execution gate, then exact candidate build/browser/clone
+  evidence; do not infer parity from prior structural publication.
+- [ ] {#BP-M1-P4-T3} **Prove the full trusted validation and artifact-promotion
+  path for the vendored site.** **Gated / not selected.** Require the candidate
+  build/smoke output, trusted artifact-only AQC and validated-artifact promotion
+  evidence, including both pre/post-merge paths. Preserve accepted pins,
+  production adapter and automatic-baseline stop unless the existing acceptance
+  gates are met. See [vendoring direction](docs/upstream-vendoring-direction.md).
 
 ### Completed foundation
 
@@ -139,6 +247,8 @@ See [docs/upstream-vendoring-direction.md](docs/upstream-vendoring-direction.md)
 
 ## Mission 2: Marketplace and Publication Reliability
 
+**Mission ID:** `BP-M2`
+
 **Outcome:** Authored artifacts produce a deterministic installable plugin, marketplace branch, and site projection.
 
 ### Work
@@ -153,6 +263,33 @@ See [docs/upstream-vendoring-direction.md](docs/upstream-vendoring-direction.md)
 - Distinguish successful marketplace publication from successful Pages deployment.
 - Add end-to-end evidence for install, package generation, marketplace publication, and Pages.
 
+### Publication evidence reconciliation (not Mission acceptance)
+
+- The historical [Pages run 35241623140](https://github.com/jnicholas000/basic-plugin/actions/runs/35241623140)
+  failed during job setup before deployment. Preserve that failure.
+- Later structural-only publication succeeded: marketplace
+  [run 42164138215](https://github.com/jnicholas000/basic-plugin/actions/runs/42164138215)
+  completed prepare/validate/publish and Pages
+  [run 42164210875](https://github.com/jnicholas000/basic-plugin/actions/runs/42164210875)
+  completed the deploy action. These job observations do not establish candidate
+  parity or a current hosted site check. The connector did not expose those job
+  source heads; the exact prior PR #33 merge `47682892eab84fc7c1a1bb91f1638f3c1ed3957b`
+  separately records successful marketplace
+  [run 42217819263](https://github.com/jnicholas000/basic-plugin/actions/runs/42217819263)
+  and Pages [run 42217915497](https://github.com/jnicholas000/basic-plugin/actions/runs/42217915497).
+- On current main at the PR #34 merge `2fe9ab9f2a9ecad7619d3fe1dfd76fc58fb17737`,
+  marketplace [run 47209914066](https://github.com/jnicholas000/basic-plugin/actions/runs/47209914066)
+  completed prepare/validate/publish, but Pages
+  [run 47210066204](https://github.com/jnicholas000/basic-plugin/actions/runs/47210066204)
+  failed at `actions/deploy-pages` after configuration and artifact upload passed.
+  Current Pages deployment is therefore not established. The cause and current
+  site behavior were not inspected here; no rerun or publication is selected.
+
+These are scoped historical workflow observations for the structural adapter.
+They do not establish end-to-end installation/runtime, vendored candidate parity,
+current Pages success or Mission 2 acceptance. The existing Mission 2 work and
+acceptance remain in scope, with Task-level decomposition pending.
+
 ### Acceptance
 
 - Re-running generation from the same source produces equivalent output.
@@ -163,6 +300,8 @@ See [docs/upstream-vendoring-direction.md](docs/upstream-vendoring-direction.md)
 ---
 
 ## Mission 3: Official and Experimental Artifact Lifecycle
+
+**Mission ID:** `BP-M3`
 
 **Outcome:** The repository can safely host both stable artifacts and work-in-progress contributions without pretending they have equal trust.
 
@@ -203,6 +342,8 @@ Reusable lifecycle, schema, security, provenance, and promotion checks belong in
 
 ## Mission 4: Trust and Third-Party Capability Safety
 
+**Mission ID:** `BP-M4`
+
 **Outcome:** A user can experiment with third-party capabilities without confusing "I chose to trust this" with "this is enterprise approved."
 
 ### Trust states to prototype
@@ -230,6 +371,8 @@ Reusable lifecycle, schema, security, provenance, and promotion checks belong in
 ---
 
 ## Mission 5: Artifact Health and Relevance
+
+**Mission ID:** `BP-M5`
 
 **Outcome:** Experimental and Official artifacts do not quietly fossilize while the surrounding ecosystem changes.
 
@@ -259,6 +402,8 @@ The reusable health/evaluation engine belongs in AQC. Basic Plugin owns schedule
 
 ## Mission 6: Behavioral Evaluations
 
+**Mission ID:** `BP-M6`
+
 **Outcome:** Promotion decisions rely on behavior evidence, not merely valid Markdown and optimistic vibes.
 
 ### Work
@@ -280,6 +425,8 @@ Evaluation runners, scoring contracts, adapters, reusable scenarios, and CI inte
 
 ## Mission 7: Customization Collision and Environment Doctor
 
+**Mission ID:** `BP-M7`
+
 **Outcome:** Users can understand which skills, agents, MCPs, plugins, instructions, and hooks overlap before debugging an invisible precedence problem for three hours.
 
 ### Work
@@ -296,6 +443,8 @@ Evaluation runners, scoring contracts, adapters, reusable scenarios, and CI inte
 ---
 
 ## Mission 8: Incubate Skills and Agents Outside Starfleet
+
+**Mission ID:** `BP-M8`
 
 **Outcome:** Useful capabilities have a home even when they are not part of the Starfleet architecture.
 
@@ -322,6 +471,8 @@ Evaluation runners, scoring contracts, adapters, reusable scenarios, and CI inte
 ---
 
 ## Mission 9: Enterprise Portability Experiments
+
+**Mission ID:** `BP-M9`
 
 **Outcome:** Personal experiments can inform a work implementation without pretending the personal repo is the enterprise production system.
 
